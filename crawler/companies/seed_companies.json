@@ -1,0 +1,8 @@
+[
+  {"company_id":"tencent","company_name":"腾讯","source_platform":"company_official","source_priority":1,"urls":["https://join.qq.com/","https://careers.tencent.com/"]},
+  {"company_id":"alibaba","company_name":"阿里巴巴","source_platform":"company_official","source_priority":1,"urls":["https://campus-talent.alibaba.com/","https://talent-holding.alibaba.com/campus/home?lang=zh"]},
+  {"company_id":"huawei","company_name":"华为","source_platform":"company_official","source_priority":1,"urls":["https://career.huawei.com/cn/campus-recruitment","https://career.huawei.com/reccampportal/portal5/campus-recruitment.html"]},
+  {"company_id":"byd","company_name":"比亚迪","source_platform":"company_official","source_priority":1,"urls":["https://job.byd.com/portal/pc/","https://job.byd.com/portal/mobile/school-home"]},
+  {"company_id":"midea","company_name":"美的集团","source_platform":"company_official","source_priority":1,"urls":["https://newpower.midea.com/","https://careers.midea.com/","https://recruit.midea.com/"]},
+  {"company_id":"niuke_portal","company_name":"牛客网岗位门户","source_platform":"niuke","source_priority":3,"urls":["https://www.nowcoder.com/jobs/school","https://www.nowcoder.com/jobs/recommend/campus"]}
+]
